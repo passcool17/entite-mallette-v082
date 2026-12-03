@@ -1,0 +1,31 @@
+{
+  "name": "La mallette de l’Entité",
+  "short_name": "Entité",
+  "description": "Twelve trials on the real 2D case, one 8-minute clock, under the Entity’s eye. English for now.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#060708",
+  "theme_color": "#060708",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "/entite-mallette/"
+}
